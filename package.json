@@ -1,0 +1,16 @@
+{
+  "name": "codex-dsh-orchestrator",
+  "version": "0.2.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "Codex plugin that plans a DAG, delegates isolated subtasks to DeepSeek Harness (dsh --profile sdk by default, with optional headless mode) in Git worktrees, verifies via deterministic gates and a read-only verifier subagent, and merges safely.",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "doctor": "node scripts/doctor.mjs",
+    "build:codex": "node scripts/build-codex.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

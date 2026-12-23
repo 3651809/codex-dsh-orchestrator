@@ -1,0 +1,4 @@
+interface:
+  display_name: "DSH Orchestrator"
+  short_description: "Plan and run DSH tasks in isolated worktrees"
+  default_prompt: "Use $dsh-orchestrator:dsh-orchestrate to plan and implement this request as fine-grained parallel tasks with DeepSeek Harness, independent cross-review, and verification."

@@ -1,0 +1,13 @@
+node_modules/
+.DS_Store
+*.log
+*.tmp
+*.ndjson
+*.tar.gz
+*.zip
+.env
+.env.*
+.dsh-runs/
+.worktrees/
+coverage/
+dist/

@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "dsh-orchestrator": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/src/server.mjs"],
+      "env": {
+        "DSH_HOST": "codex"
+      },
+      "env_vars": [
+        "CODEX_HOME",
+        "DSH_PROVIDER",
+        "DSH_MODEL",
+        "DSH_HOME",
+        "DSH_RUNNER_MODE",
+        "DSH_BIN",
+        "DSH_MAX_CONCURRENCY",
+        "DSH_SANDBOX_MODE",
+        "DSH_DOCKER_IMAGE",
+        "DEEPSEEK_API_KEY"
+      ]
+    }
+  }
+}

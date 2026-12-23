@@ -1,0 +1,28 @@
+{
+  "name": "dsh-orchestrator",
+  "version": "0.2.0",
+  "description": "Plan a task DAG, delegate isolated subtasks to DeepSeek Harness (dsh) in separate Git worktrees, verify them with deterministic gates and a read-only verifier subagent, and merge approved work safely.",
+  "license": "MIT",
+  "author": {
+    "name": "3651809",
+    "url": "https://github.com/3651809"
+  },
+  "homepage": "https://github.com/3651809/codex-dsh-orchestrator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/3651809/codex-dsh-orchestrator"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "DeepSeek Harness Orchestrator",
+    "shortDescription": "Plan, dispatch, verify, and merge DSH subtasks",
+    "longDescription": "Orchestrate complex coding tasks in Codex: plan a DAG, dispatch isolated subtasks to DeepSeek Harness (dsh) inside Git worktrees, verify each result with deterministic gates and a read-only verifier subagent, revise failures, and merge approved branches safely.",
+    "developerName": "3651809",
+    "category": "Developer Tools",
+    "websiteURL": "https://github.com/3651809/codex-dsh-orchestrator",
+    "defaultPrompt": [
+      "Use $dsh-orchestrator:dsh-orchestrate to plan and implement this request in isolated subtasks with DeepSeek Harness and verification."
+    ]
+  }
+}
